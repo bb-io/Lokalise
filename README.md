@@ -58,6 +58,7 @@ Lokalise is a continuous localization and translation management platform. This 
 - **Upload file to marketing project** Uploads a UTF-8 HTML file to a marketing project and waits for processing to finish.
     Advanced settings:
   - **Title**: Sets displayed title; defaults to file name and supports up to 256 characters.
+  - **Apply TM** is enabled by default. Lokalise applies 100% translation memory matches during upload and gives them priority over automations. Set this to `false` to restore the previous upload behavior.
 - **Upload file to project as XLIFF** Uploads an XLIFF file to a project, converting memoQ XLIFF files when needed.
     Advanced settings:
   - **Overwrite existing keys**: Updates matching existing keys instead of creating new keys.

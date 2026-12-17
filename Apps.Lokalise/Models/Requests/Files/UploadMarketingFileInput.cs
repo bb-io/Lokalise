@@ -16,4 +16,7 @@ public class UploadMarketingFileInput
 
     [Display("Title", Description = "Title displayed for marketing content. Defaults to the file name and must not exceed 256 characters.")]
     public string? Title { get; set; }
+
+    [Display("Apply TM", Description = "Automatically apply 100% translation memory matches during upload. Enabled by default.")]
+    public bool? ApplyTM { get; set; }
 }

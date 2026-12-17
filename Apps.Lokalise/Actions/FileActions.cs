@@ -107,6 +107,7 @@ public class FileActions(InvocationContext invocationContext, IFileManagementCli
         var body = new
         {
             replace_modified = true,
+            apply_tm = input.ApplyTM ?? true,
             lang_iso = input.LanguageCode,
             filename = $"{input.File.Name}.json",
             format = "json",
